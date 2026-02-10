@@ -5,8 +5,8 @@ const axios = require('axios');
 require('dotenv').config();
 
 const app = express();
-const PORT = process.env.PORT || 3001;
-const OFFICIAL_EMAIL = process.env.OFFICIAL_EMAIL || "garvit.nagpal@chitkara.edu.in";
+const PORT = process.env.PORT || 3002; 
+const OFFICIAL_EMAIL = process.env.OFFICIAL_EMAIL || "garvit0165.be23@chitkara.edu.in";
 const GEMINI_API_KEY = process.env.GEMINI_API_KEY;
 
 // Middleware
